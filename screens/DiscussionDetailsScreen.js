@@ -64,7 +64,7 @@ try{
 
 const res = await axios.get(
 
-"https://smarthub-backend-gykc.onrender.com/api/messages/${channel._id}"
+`https://smarthub-backend-gykc.onrender.com/api/messages/${channel._id}`
 
 );
 
